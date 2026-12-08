@@ -171,5 +171,22 @@
       "website": "https://buriedservices.com/ge.html"
     },
     "tags": ["free", "screener", "charts", "favorites"]
+  },
+  {
+    "name": "FlipScape",
+    "slug": "flipscape",
+    "tagline": "OSRS GE price checker with after-tax margins, charts, trade tracking and a separate Hardcore Worlds market desk.",
+    "author": "FlipScape",
+    "components": {
+      "website": "https://flipscape.gg/"
+    },
+    "tags": [
+      "freemium",
+      "charts",
+      "portfolio",
+      "analytics",
+      "screener",
+      "trends"
+    ]
   }
 ]
