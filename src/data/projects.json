@@ -171,5 +171,15 @@
       "website": "https://buriedservices.com/ge.html"
     },
     "tags": ["free", "screener", "charts", "favorites"]
+  },
+  {
+    "name": "OSRS Margins",
+    "slug": "osrs-margins",
+    "tagline": "Compare flip margins, trading volume and price history for the main game and Hardcore Worlds. See which high alchs stayed profitable over the last seven days.",
+    "author": "Causality Labs",
+    "components": {
+      "website": "https://osrsmargins.com/"
+    },
+    "tags": ["freemium", "screener", "charts", "alerts"]
   }
 ]
