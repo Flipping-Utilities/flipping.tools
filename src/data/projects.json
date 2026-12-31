@@ -171,5 +171,15 @@
       "website": "https://buriedservices.com/ge.html"
     },
     "tags": ["free", "screener", "charts", "favorites"]
+  },
+  {
+    "name": "ScapeProfit GE Tracker",
+    "slug": "scapeprofit-ge-tracker",
+    "tagline": "Screen OSRS Grand Exchange flips by budget and volume, then log completed trades in a local CSV ledger.",
+    "author": "ScapeProfit",
+    "components": {
+      "website": "https://scapeprofit.com/ge-tracker/"
+    },
+    "tags": ["free", "screener", "charts"]
   }
 ]
