@@ -171,5 +171,15 @@
       "website": "https://buriedservices.com/ge.html"
     },
     "tags": ["free", "screener", "charts", "favorites"]
+  },
+  {
+    "name": "OSRS Items",
+    "slug": "osrs-items",
+    "tagline": "Live price, buy limit, high alch and daily volume for every tradeable item, plus today's biggest movers.",
+    "author": "osrsitems.com",
+    "components": {
+      "website": "https://osrsitems.com/"
+    },
+    "tags": ["free", "charts"]
   }
 ]
